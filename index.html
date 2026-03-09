@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDEBAR -->
+    <div class="sidebar">
+        <h3>Filters</h3>
+
+        <input type="text" id="search" placeholder="Search name or email">
+
+        <label>Role</label>
+        <select id="roleFilter">
+            <option value="">All Roles</option>
+            <option value="Admin">Admin</option>
+            <option value="User">User</option>
+        </select>
+
+        <label>Status</label>
+        <select id="statusFilter">
+            <option value="">All Status</option>
+            <option value="Active">Active</option>
+            <option value="Inactive">Inactive</option>
+        </select>
+    </div>
+
+
+    <!-- RIGHT DATA AREA -->
+    <div class="content">
+
+        <h2>User Table</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th data-column="id">ID</th>
+                    <th data-column="name">Name</th>
+                    <th data-column="email">Email</th>
+                    <th data-column="role">Role</th>
+                    <th data-column="status">Status</th>
+                    <th data-column="joinedAt">Joined</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+
+        <div class="pagination" id="pagination"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
